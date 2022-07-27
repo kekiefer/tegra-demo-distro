@@ -22,3 +22,7 @@
 	path = repos/meta-ka-integration
 	url = https://github.com/kekiefer/meta-ka-integration
 	branch = master
+[submodule "repos/meta-java"]
+	path = repos/meta-java
+	url = git://git.yoctoproject.org/meta-java
+	branch = kirkstone
